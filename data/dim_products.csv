@@ -1,0 +1,51 @@
+ProductID,ProductName,Category,UnitCost,ListPrice
+1,Product 1,Electronics,9.88,117.26
+2,Product 2,Apparel,32.21,49.97
+3,Product 3,Sports,21.95,174.55
+4,Product 4,Electronics,23.27,100.74
+5,Product 5,Sports,10.17,87.55
+6,Product 6,Sports,86.81,185.19
+7,Product 7,Groceries,162.84,12.53
+8,Product 8,Apparel,141.14,142.7
+9,Product 9,Apparel,46.99,307.76
+10,Product 10,Electronics,23.09,47.72
+11,Product 11,Groceries,122.73,324.78
+12,Product 12,Home & Garden,109.56,389.52
+13,Product 13,Home & Garden,20.37,124.34
+14,Product 14,Sports,177.66,151.04
+15,Product 15,Apparel,142.39,27.87
+16,Product 16,Apparel,155.75,394.24
+17,Product 17,Apparel,173.96,158.25
+18,Product 18,Home & Garden,128.96,152.28
+19,Product 19,Groceries,74.28,271.37
+20,Product 20,Electronics,123.78,76.74
+21,Product 21,Apparel,36.86,157.99
+22,Product 22,Sports,47.82,136.47
+23,Product 23,Electronics,49.66,22.52
+24,Product 24,Groceries,83.23,35.81
+25,Product 25,Sports,175.89,132.72
+26,Product 26,Home & Garden,82.15,366.67
+27,Product 27,Home & Garden,32.86,64.46
+28,Product 28,Sports,110.1,301.34
+29,Product 29,Home & Garden,180.08,165.77
+30,Product 30,Apparel,199.48,63.95
+31,Product 31,Home & Garden,22.73,28.38
+32,Product 32,Electronics,34.8,72.39
+33,Product 33,Home & Garden,121.3,160.06
+34,Product 34,Sports,199.24,216.35
+35,Product 35,Sports,172.85,14.48
+36,Product 36,Electronics,137.93,219.42
+37,Product 37,Groceries,154.88,142.67
+38,Product 38,Groceries,89.78,186.95
+39,Product 39,Groceries,194.52,307.17
+40,Product 40,Sports,182.96,349.5
+41,Product 41,Groceries,169.13,207.99
+42,Product 42,Apparel,34.8,307.38
+43,Product 43,Sports,190.93,369.75
+44,Product 44,Electronics,121.79,200.56
+45,Product 45,Electronics,186.17,352.7
+46,Product 46,Groceries,51.69,103.94
+47,Product 47,Sports,189.66,43.4
+48,Product 48,Home & Garden,164.12,391.41
+49,Product 49,Sports,154.34,60.07
+50,Product 50,Home & Garden,189.64,74.4

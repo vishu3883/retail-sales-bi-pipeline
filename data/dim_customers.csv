@@ -1,0 +1,201 @@
+CustomerID,CustomerName,Region,Segment,City
+1,Customer_1,Midwest,SMB,Seattle
+2,Customer_2,South,SMB,New York
+3,Customer_3,East,Corporate,Dallas
+4,Customer_4,West,SMB,Seattle
+5,Customer_5,North,Retail,New York
+6,Customer_6,North,Corporate,Chicago
+7,Customer_7,Midwest,SMB,New York
+8,Customer_8,Midwest,Retail,Chicago
+9,Customer_9,North,SMB,Chicago
+10,Customer_10,South,Retail,Chicago
+11,Customer_11,East,Retail,New York
+12,Customer_12,East,SMB,Seattle
+13,Customer_13,South,SMB,New York
+14,Customer_14,Midwest,SMB,Seattle
+15,Customer_15,South,Corporate,Seattle
+16,Customer_16,South,Retail,Chicago
+17,Customer_17,West,Corporate,Seattle
+18,Customer_18,West,Corporate,Chicago
+19,Customer_19,North,Retail,Seattle
+20,Customer_20,East,Retail,New York
+21,Customer_21,South,Retail,Seattle
+22,Customer_22,South,Corporate,New York
+23,Customer_23,East,Corporate,New York
+24,Customer_24,North,Corporate,Chicago
+25,Customer_25,North,SMB,Chicago
+26,Customer_26,North,Retail,New York
+27,Customer_27,West,Corporate,Seattle
+28,Customer_28,South,Corporate,Chicago
+29,Customer_29,South,Corporate,Chicago
+30,Customer_30,West,Corporate,Seattle
+31,Customer_31,East,Corporate,Seattle
+32,Customer_32,South,Retail,Dallas
+33,Customer_33,South,Retail,Chicago
+34,Customer_34,East,Retail,Chicago
+35,Customer_35,Midwest,Corporate,New York
+36,Customer_36,North,SMB,Chicago
+37,Customer_37,South,Retail,Chicago
+38,Customer_38,South,Corporate,Chicago
+39,Customer_39,Midwest,Retail,Chicago
+40,Customer_40,Midwest,Retail,Seattle
+41,Customer_41,Midwest,SMB,Dallas
+42,Customer_42,East,Retail,Dallas
+43,Customer_43,South,Corporate,Seattle
+44,Customer_44,South,SMB,Dallas
+45,Customer_45,West,Corporate,Chicago
+46,Customer_46,North,Corporate,Chicago
+47,Customer_47,North,SMB,New York
+48,Customer_48,Midwest,Corporate,New York
+49,Customer_49,East,Retail,New York
+50,Customer_50,East,Corporate,New York
+51,Customer_51,West,SMB,Dallas
+52,Customer_52,Midwest,SMB,Chicago
+53,Customer_53,Midwest,Corporate,Chicago
+54,Customer_54,South,Corporate,Chicago
+55,Customer_55,North,SMB,New York
+56,Customer_56,East,Corporate,New York
+57,Customer_57,East,Retail,Dallas
+58,Customer_58,Midwest,Corporate,Dallas
+59,Customer_59,North,Retail,Seattle
+60,Customer_60,East,Retail,Chicago
+61,Customer_61,East,Retail,Dallas
+62,Customer_62,South,SMB,Seattle
+63,Customer_63,Midwest,SMB,Seattle
+64,Customer_64,Midwest,Retail,Chicago
+65,Customer_65,North,SMB,New York
+66,Customer_66,Midwest,Retail,Dallas
+67,Customer_67,Midwest,SMB,New York
+68,Customer_68,West,Retail,Chicago
+69,Customer_69,East,Corporate,Chicago
+70,Customer_70,East,Retail,New York
+71,Customer_71,North,Corporate,Seattle
+72,Customer_72,Midwest,SMB,New York
+73,Customer_73,South,Retail,New York
+74,Customer_74,West,Retail,New York
+75,Customer_75,East,Corporate,New York
+76,Customer_76,East,Retail,Chicago
+77,Customer_77,West,Retail,Seattle
+78,Customer_78,South,Retail,Seattle
+79,Customer_79,East,Corporate,New York
+80,Customer_80,South,Retail,New York
+81,Customer_81,West,Corporate,Dallas
+82,Customer_82,North,Corporate,Dallas
+83,Customer_83,Midwest,Corporate,Dallas
+84,Customer_84,North,Retail,Dallas
+85,Customer_85,South,SMB,Dallas
+86,Customer_86,North,Retail,Seattle
+87,Customer_87,East,SMB,Dallas
+88,Customer_88,West,SMB,Chicago
+89,Customer_89,West,SMB,New York
+90,Customer_90,East,Retail,Seattle
+91,Customer_91,North,SMB,New York
+92,Customer_92,East,Corporate,Chicago
+93,Customer_93,East,SMB,Dallas
+94,Customer_94,North,SMB,Dallas
+95,Customer_95,Midwest,Corporate,Seattle
+96,Customer_96,East,Corporate,Dallas
+97,Customer_97,Midwest,Retail,New York
+98,Customer_98,West,SMB,Seattle
+99,Customer_99,South,SMB,Dallas
+100,Customer_100,West,SMB,Chicago
+101,Customer_101,East,Corporate,New York
+102,Customer_102,West,SMB,Dallas
+103,Customer_103,West,Corporate,Seattle
+104,Customer_104,South,SMB,Seattle
+105,Customer_105,South,SMB,Chicago
+106,Customer_106,East,SMB,Dallas
+107,Customer_107,North,Retail,Dallas
+108,Customer_108,South,Retail,New York
+109,Customer_109,North,Retail,New York
+110,Customer_110,West,SMB,Chicago
+111,Customer_111,West,Corporate,New York
+112,Customer_112,West,Corporate,Seattle
+113,Customer_113,South,Retail,Chicago
+114,Customer_114,North,Corporate,New York
+115,Customer_115,South,SMB,Seattle
+116,Customer_116,North,SMB,New York
+117,Customer_117,North,Corporate,New York
+118,Customer_118,West,SMB,Dallas
+119,Customer_119,West,SMB,Seattle
+120,Customer_120,Midwest,Corporate,New York
+121,Customer_121,West,Corporate,Dallas
+122,Customer_122,South,SMB,Dallas
+123,Customer_123,Midwest,Corporate,New York
+124,Customer_124,East,Corporate,Chicago
+125,Customer_125,East,Retail,Dallas
+126,Customer_126,East,Corporate,Chicago
+127,Customer_127,South,Retail,New York
+128,Customer_128,West,SMB,New York
+129,Customer_129,South,Retail,Seattle
+130,Customer_130,West,Corporate,Seattle
+131,Customer_131,West,Retail,New York
+132,Customer_132,West,Corporate,Chicago
+133,Customer_133,Midwest,Corporate,Seattle
+134,Customer_134,North,Corporate,Dallas
+135,Customer_135,West,Corporate,New York
+136,Customer_136,West,Retail,Dallas
+137,Customer_137,West,Corporate,Chicago
+138,Customer_138,West,Corporate,Seattle
+139,Customer_139,South,Corporate,New York
+140,Customer_140,Midwest,SMB,Chicago
+141,Customer_141,West,SMB,Chicago
+142,Customer_142,North,SMB,Seattle
+143,Customer_143,South,Corporate,New York
+144,Customer_144,North,Corporate,Seattle
+145,Customer_145,East,Retail,Seattle
+146,Customer_146,East,Corporate,Seattle
+147,Customer_147,East,Corporate,Dallas
+148,Customer_148,North,Corporate,Chicago
+149,Customer_149,Midwest,Retail,Dallas
+150,Customer_150,South,SMB,Chicago
+151,Customer_151,North,Retail,New York
+152,Customer_152,South,Retail,New York
+153,Customer_153,South,Retail,Seattle
+154,Customer_154,North,SMB,New York
+155,Customer_155,West,SMB,Dallas
+156,Customer_156,East,Retail,Chicago
+157,Customer_157,South,Corporate,Chicago
+158,Customer_158,Midwest,Retail,Dallas
+159,Customer_159,Midwest,SMB,Seattle
+160,Customer_160,West,SMB,New York
+161,Customer_161,North,SMB,New York
+162,Customer_162,North,SMB,Dallas
+163,Customer_163,Midwest,Retail,Chicago
+164,Customer_164,East,SMB,Seattle
+165,Customer_165,East,Retail,Dallas
+166,Customer_166,North,Corporate,Seattle
+167,Customer_167,North,Corporate,Dallas
+168,Customer_168,West,SMB,New York
+169,Customer_169,West,Retail,Dallas
+170,Customer_170,Midwest,SMB,Seattle
+171,Customer_171,West,Corporate,Dallas
+172,Customer_172,East,Retail,Chicago
+173,Customer_173,East,Corporate,New York
+174,Customer_174,West,SMB,Seattle
+175,Customer_175,East,Retail,Seattle
+176,Customer_176,East,Retail,Seattle
+177,Customer_177,South,Corporate,Dallas
+178,Customer_178,East,Corporate,Dallas
+179,Customer_179,Midwest,Retail,New York
+180,Customer_180,North,Retail,Seattle
+181,Customer_181,West,SMB,New York
+182,Customer_182,West,SMB,Seattle
+183,Customer_183,West,Retail,Chicago
+184,Customer_184,East,Retail,Seattle
+185,Customer_185,South,Corporate,Dallas
+186,Customer_186,West,SMB,Dallas
+187,Customer_187,West,SMB,Dallas
+188,Customer_188,East,SMB,Seattle
+189,Customer_189,East,Corporate,Dallas
+190,Customer_190,South,Retail,New York
+191,Customer_191,East,Retail,New York
+192,Customer_192,South,Retail,Seattle
+193,Customer_193,East,SMB,Dallas
+194,Customer_194,North,Retail,Dallas
+195,Customer_195,South,Corporate,New York
+196,Customer_196,East,Retail,New York
+197,Customer_197,East,Retail,Chicago
+198,Customer_198,Midwest,Corporate,New York
+199,Customer_199,West,Retail,Chicago
+200,Customer_200,Midwest,Corporate,Seattle
